@@ -1,0 +1,43 @@
+node_modules
+# Expo
+.expo/
+
+# Dependencies
+node_modules/
+
+# Build
+dist/
+web-build/
+expo-env.d.ts
+.expo
+node_modules
+# Dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# AI local configuration
+.claude/
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# TypeScript
+*.tsbuildinfo
